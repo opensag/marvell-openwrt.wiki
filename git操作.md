@@ -3,10 +3,12 @@ git clone https://github.com/opensag/build.git
 
 
 #创建并切换分支
+
 git checkout -b test
 
 
 #修订并提交远程分支
+
 vi test 
 
 git add test
@@ -16,6 +18,7 @@ git commit -m "add test"
 git push -u origin test
 
 #merge到master分支
+
 git checkout master
 
 git merge test
@@ -23,4 +26,5 @@ git merge test
 git push origin master
 
 #切换分支
+
 git checkout test
