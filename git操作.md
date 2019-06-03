@@ -29,3 +29,9 @@ git push origin master
 #切换分支
 
 git checkout test
+
+​​#创建并切换远程分支
+
+git checkout -t origin/test
+
+git pull
