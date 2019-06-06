@@ -3,10 +3,15 @@
 git clone https://github.com/opensag/xxx.git
 
 
-#创建并切换分支
+#创建并切换分支  ---不存在远程分支
 
 git checkout -b test
 
+​​#创建并切换远程分支 ----远程分支已经存在
+
+git checkout -t origin/test
+
+git pull
 
 #修订并提交远程分支
 
@@ -29,9 +34,3 @@ git push origin master
 #切换分支
 
 git checkout test
-
-​​#创建并切换远程分支
-
-git checkout -t origin/test
-
-git pull
