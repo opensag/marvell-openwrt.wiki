@@ -1,3 +1,10 @@
+#修订规范：
+
+1、branch分支厂商自行维护；
+
+2、merge到master分支：在merge前需重新拉最新master分支做为基线创建merge-XXX（顺序累加，避免重复）分支进行一次性提交，需保证没有冲突。
+
+
 #拉代码
 
 git clone https://github.com/opensag/xxx.git
